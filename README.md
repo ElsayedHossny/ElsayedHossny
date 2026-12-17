@@ -13,7 +13,7 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=ElsayedHossny&style=for-the-badge&color=1A73E8)](https://github.com/ElsayedHossny)
 <br/>
 
-**`Software Engineer`** · **`Full-Stack Engineer Reactjs-Nextjs/Nodejs`** ` Backend Developer` . ` Frontend Developer `<br/>
+**`Software Engineer`** · **`Full-Stack Engineer Reactjs-Nextjs/Nodejs-Nestjs`** ` Backend Developer` . ` Frontend Developer `<br/>
  
  `Graduated From Banha Faculty of Engineering` **`Computer Engineering graduated`**
 
